@@ -211,7 +211,7 @@ export const KATEXLIST = [
     ],
   },
   {
-    name: '矩形',
+    name: '箭头',
     children: [
       '\\leftarrow',
       '\\Leftarrow',
